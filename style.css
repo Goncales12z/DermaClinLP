@@ -167,9 +167,8 @@ img { max-width: 100%; display: block; }
 }
 .hero-copy {
   position: relative;
-  padding: 72px 48px 56px 24px;
-  max-width: 560px;
-  margin-left: auto;
+  padding: 72px 48px 56px max(24px, calc((100vw - 1140px) / 2));
+  max-width: 660px;
   display: flex;
   flex-direction: column;
   justify-content: center;
