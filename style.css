@@ -292,34 +292,75 @@ img { max-width: 100%; display: block; }
 .section-cta { text-align: center; margin-top: 44px; }
 
 /* ---------- Services (full listing page) ---------- */
-.service-category { margin-bottom: 56px; }
-.service-category h2 {
-  border-bottom: 2px solid var(--teal-400);
-  padding-bottom: 12px;
-  margin-bottom: 24px;
+.service-category { margin-bottom: 64px; }
+.service-category-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
 }
+.service-category-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--teal-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+.service-category-head h2 {
+  margin: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.service-category-head p {
+  margin: 4px 0 0;
+  color: var(--slate-500);
+  font-size: 0.92rem;
+}
+.service-category-head > div { flex: 1; }
+
 .service-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 12px 32px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
   list-style: none;
   padding: 0;
   margin: 0;
 }
 .service-list li {
-  padding: 14px 0;
-  border-bottom: 1px solid rgba(14,36,63,0.1);
+  position: relative;
+  background: var(--white);
+  border: 1px solid rgba(14,36,63,0.08);
+  border-radius: var(--radius);
+  padding: 22px 20px 20px;
   display: flex;
-  align-items: baseline;
+  flex-direction: column;
   gap: 10px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
-.service-list li::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--teal-400);
-  flex-shrink: 0;
+.service-list li:hover {
+  transform: translateY(-4px);
+  border-color: var(--teal-400);
+  box-shadow: 0 14px 30px rgba(14,36,63,0.1);
+}
+.service-list .service-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--teal-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+.service-list .service-name {
+  font-weight: 700;
+  color: var(--navy-900);
+  font-size: 0.98rem;
+  line-height: 1.35;
 }
 
 /* ---------- About / photo split ---------- */
