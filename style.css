@@ -190,6 +190,29 @@ img { max-width: 100%; display: block; }
   color: rgba(255,255,255,0.75);
 }
 .hero-stats strong { color: var(--white); }
+
+.hero-signature {
+  margin: 28px 0 0;
+  padding-left: 18px;
+  border-left: 3px solid var(--teal-400);
+}
+.hero-signature p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: rgba(255,255,255,0.88);
+  margin: 0;
+}
+.hero-signature cite {
+  display: block;
+  margin-top: 8px;
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate-500);
+}
 .hero-copy .eyebrow span { color: var(--teal-400); }
 .hero-copy h1 { color: var(--white); }
 .hero-copy h1 em {
