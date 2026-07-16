@@ -106,7 +106,7 @@ img { max-width: 100%; display: block; }
   gap: 10px;
   text-decoration: none;
 }
-.brand img { height: 46px; width: auto; }
+.brand img { height: 54px; width: auto; }
 
 .main-nav ul {
   display: flex;
@@ -160,18 +160,38 @@ img { max-width: 100%; display: block; }
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: stretch;
+  min-height: 600px;
   background: var(--navy-900);
   color: var(--white);
   overflow: hidden;
 }
 .hero-copy {
-  padding: 96px 48px 96px 24px;
+  position: relative;
+  padding: 72px 48px 56px 24px;
   max-width: 560px;
   margin-left: auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  /* padrão decorativo sutil (cruzes), ecoando o elemento gráfico
+     que a própria clínica já usa nas artes do Instagram */
+  background-image:
+    radial-gradient(circle at 85% 12%, rgba(127,203,211,0.16) 0%, transparent 40%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%237fcbd3' stroke-opacity='0.14' stroke-width='2'%3E%3Cpath d='M12 4v16M4 12h16'/%3E%3Cpath d='M56 40v16M48 48h16'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat, repeat;
+  background-position: right top, top left;
 }
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  font-size: 0.86rem;
+  color: rgba(255,255,255,0.75);
+}
+.hero-stats strong { color: var(--white); }
 .hero-copy .eyebrow span { color: var(--teal-400); }
 .hero-copy h1 { color: var(--white); }
 .hero-copy h1 em {
@@ -212,6 +232,8 @@ img { max-width: 100%; display: block; }
   min-height: 420px;
 }
 .hero-media img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -456,7 +478,7 @@ form.contact-form { display: flex; flex-direction: column; gap: 16px; }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
 .footer-grid a { text-decoration: none; color: inherit; }
 .footer-grid a:hover { color: var(--teal-400); }
-.footer-brand img { height: 40px; margin-bottom: 14px; filter: brightness(0) invert(1); }
+.footer-brand img { height: 46px; margin-bottom: 14px; filter: brightness(0) invert(1); }
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.12);
   padding-top: 20px;
