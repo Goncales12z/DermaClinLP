@@ -158,7 +158,7 @@ img { max-width: 100%; display: block; }
 .hero {
   position: relative;
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1fr 1fr;
   align-items: stretch;
   min-height: 600px;
   background: var(--navy-900);
@@ -167,8 +167,7 @@ img { max-width: 100%; display: block; }
 }
 .hero-copy {
   position: relative;
-  padding: 72px 48px 56px max(24px, calc((100vw - 1140px) / 2));
-  max-width: 660px;
+  padding: 72px 56px 56px max(24px, calc((100vw - 1140px) / 2));
   display: flex;
   flex-direction: column;
   justify-content: center;
